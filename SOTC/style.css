@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=WDXL+Lubrifont+TC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=WDXL+Lubrifont+TC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=IM+Fell+English+SC&family=WDXL+Lubrifont+TC&display=swap');
+
+body {
+    font-family: "EB Garamond", serif;
+    background-color: #4A6E91;
+    background-image: url();
+    margin: 0;
+}
+
+.titulo {
+      display: block;
+      margin: auto;
+      width: 20%;
+}
+
+.corpotexto {
+font-family: "EB Garamond", serif;
+align-items: center;
+}
+
+.blocos {
+    width: 45%; /* Largura da caixa */
+    height: 500px; /* Altura da caixa */
+    border: 1px solid #B2B2B2; /* Borda preta de 1 pixel */
+    padding: 45%px; /* Espaçamento interno (preenchimento) */
+    margin: 10px; /* Espaçamento externo (margem) */
+  }
+
+.doisblocos {
+    display: flex;
+    flex-direction: row;
+}
