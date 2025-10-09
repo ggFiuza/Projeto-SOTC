@@ -2,9 +2,7 @@ const selecoes = document.querySelectorAll('.selecao');
 
 const blocoDescricao = document.querySelector('.blocos2');
 
-
-let clickedCount = 0;
-const totalSelecoes = selecoes.length;
+let wanderContador = 0; 
 
 function passmous(){
     selecoes.forEach(selecao => {
@@ -20,7 +18,7 @@ function montarDiv(evento) {
   const imgSrc = elemento.querySelector('img')?.src || '';
   blocoDescricao.innerHTML = `
     <h2 class = "titulo">${titulo}</h2>
-    <p class = desc-texto>${descricao}</p>
+    <p class = "desc-texto">${descricao}</p>
     ${imgSrc ? `<img class = "desc-img" src="${imgSrc}" alt="${titulo}">` : ''}
   `;
 }
