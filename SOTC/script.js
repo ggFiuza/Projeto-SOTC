@@ -2,6 +2,8 @@ const selecoes = document.querySelectorAll('.selecao');
 
 const blocoDescricao = document.querySelector('.blocos2');
 
+const blocoDormin = document.querySelector('selecao')
+
 let wanderContador = 0; 
 
 function passmous(){
@@ -10,7 +12,6 @@ function passmous(){
         selecao.addEventListener("click", onClickSelecao);
     })  
 }
-
 function montarDiv(evento) {
   const elemento = evento.currentTarget;
   const titulo = (elemento.querySelector('p').innerText) 
@@ -31,6 +32,7 @@ function onClickSelecao(evento) {
     wanderContador++;
     if (wanderContador === 16) {
       liberarDormin();
+      liberarDivDormin();
       return;
     }
   }
@@ -47,7 +49,13 @@ function liberarDormin(){
     </p>
     <img class="desc-img" src="Imagens/Dormin.png" alt="Dormin">
   `;
+
   blocoDescricao.innerHTML = dorminDescricao;
+
+}
+
+function liberarDivDormin(){
+        document.getElementById("segredo").style.display = "block";
 }
 
 passmous();

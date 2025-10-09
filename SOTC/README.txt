@@ -37,3 +37,5 @@ Fundo Geral: Um tom mais escuro, como Cinza Escuro (#2A2A2A), com texturas subti
 Cabeçalho e Barra Lateral Direita: Azul Profundo (#1C3D61), com o texto em Branco Neve (#F0F0F0) e pequenos detalhes de interação em Amarelo Dourado (#FFDD5C).
 
 Elementos Visuais: Os titãs nas imagens podem ser acinzentados, com bordas em Laranja Suave (#F1B55C) ou Verde Escuro (#3A563C), criando uma sensação de conexão com o ambiente natural.
+
+https://clubedovideogame.com.br/shadow-of-the-colossus-colossos-excluidos/

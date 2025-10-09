@@ -19,11 +19,15 @@ body {
     text-align: center;
 }
 
+#cabecalhoo {
+width: 500px;
+}
 .corpotexto {
     font-family: "EB Garamond", serif;
     color: #f3e29f;
     font-size: 18px;
     text-align: justify;
+    padding: 5px;
 }
 
 .blocos {
@@ -31,7 +35,7 @@ body {
     height: 700px;
     border: 2px solid #B2B2B2;
     padding: 20px;
-
+    overflow-y: auto;
     margin-right: 5px;
     background-color: #2f3835;
     border-color: #5E6654;
@@ -45,7 +49,7 @@ body {
     height: 700px;
     border: 2px solid #B2B2B2;
     padding: 20px;
-
+    
     margin-left: 5px;
     background-color: #2f3835;
     border-color: #5E6654;
@@ -115,4 +119,8 @@ body {
     color: #f3e29f;
     font-size: 18px;
     text-align: justify;
+}
+
+#segredo {
+display: none
 }
