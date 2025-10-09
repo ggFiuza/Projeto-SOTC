@@ -2,21 +2,54 @@ const selecoes = document.querySelectorAll('.selecao');
 
 const blocoDescricao = document.querySelector('.blocos2');
 
+
+let clickedCount = 0;
+const totalSelecoes = selecoes.length;
+
 function passmous(){
     selecoes.forEach(selecao => {
         selecao.addEventListener("mouseover", montarDiv);
+        selecao.addEventListener("click", onClickSelecao);
     })  
 }
 
 function montarDiv(evento) {
-  const el = evento.currentTarget;
-  const titulo = (el.querySelector('p').innerText) 
-  const descricao = el.dataset.descricao;
-  const imgSrc = el.querySelector('img')?.src || '';
+  const elemento = evento.currentTarget;
+  const titulo = (elemento.querySelector('p').innerText) 
+  const descricao = elemento.dataset.descricao;
+  const imgSrc = elemento.querySelector('img')?.src || '';
   blocoDescricao.innerHTML = `
     <h2 class = "titulo">${titulo}</h2>
     <p class = desc-texto>${descricao}</p>
     ${imgSrc ? `<img class = "desc-img" src="${imgSrc}" alt="${titulo}">` : ''}
   `;
 }
+
+
+function onClickSelecao(evento) {
+  const elemento = evento.currentTarget;
+
+  if (elemento.id === 'wander') {
+    wanderContador++;
+    if (wanderContador === 16) {
+      liberarDormin();
+      return;
+    }
+  }
+  
+  montarDiv(evento); 
+}
+
+function liberarDormin(){
+  const dorminDescricao = `
+    <h2 class="titulo">Dormin</h2>
+    <p class="desc-texto">
+      Dormin é a misteriosa entidade presente no Santuário de Adoração. É a força que oferece a Wander a chance de
+      ressuscitar Mono em troca da derrota dos colossos. Sua natureza é ambígua, evocando tanto poder quanto sacrifício.
+    </p>
+    <img class="desc-img" src="Imagens/Dormin.png" alt="Dormin">
+  `;
+  blocoDescricao.innerHTML = dorminDescricao;
+}
+
 passmous();
